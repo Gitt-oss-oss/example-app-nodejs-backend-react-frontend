@@ -12,7 +12,21 @@
     "react": "^16.13.1",
     "react-dom": "^16.13.1",
     "sucrase": "^3.15.0",
-    "webpack": "^4.43.0",
+    "webpack": "^4.47.0",
     "webpack-cli": "^3.3.12"
-  }
+  },
+  "description": "> This is an example app created for the blog post '[What is a good directory structure for a monorepo with a Node.js back end and React front end?](https://simonplend.com/what-is-a-good-directory-structure-for-a-monorepo-with-a-node-js-back-end-and-react-front-end/)'.",
+  "version": "1.0.0",
+  "main": "webpack.config.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DevOps2-Fundamentals/example-app-nodejs-backend-react-frontend.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/DevOps2-Fundamentals/example-app-nodejs-backend-react-frontend/issues"
+  },
+  "homepage": "https://github.com/DevOps2-Fundamentals/example-app-nodejs-backend-react-frontend#readme"
 }
